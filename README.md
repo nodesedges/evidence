@@ -32,6 +32,29 @@ Information becomes knowledge and is never static.
 
 It grows, improves, and evolves over time.
 
+## The Problem
+
+Current AI systems are optimized to generate answers.
+
+But generating an answer does not mean creating information or knowledge.
+
+An answer can be fluent, convincing, and completely wrong.
+
+Evidence takes a different approach:
+
+Knowledge should emerge from verified information, not from prediction.
+
+Every claim should have:
+- a source
+- supporting evidence
+- a trust level
+- a history
+- the ability to be challenged
+
+The goal is not to make AI sound more intelligent.
+
+The goal is to make information more trustworthy.
+
 ## The Role of the LLM
 
 The language model is **not** the source of truth.
