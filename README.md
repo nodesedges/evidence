@@ -32,7 +32,7 @@ Information becomes knowledge and is never static.
 
 It grows, improves, and evolves over time.
 
-## The Problem
+## The Problem 
 
 Current AI systems are optimized to generate answers.
 
